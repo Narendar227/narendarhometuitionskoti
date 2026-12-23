@@ -5,17 +5,16 @@ import { Minus, Plus } from 'lucide-react'
 import { cn } from '@/lib/utils'
 import { ScrollReveal } from './scroll-reveal'
 import { SectionHeading } from './section-heading'
-import { PHONE_DISPLAY } from './site-data'
 
 const FAQS = [
-  { q: 'How can I find a home tutor in Koti?', a: 'Share the student’s class, board, subjects and preferred location through our Join as Parent form, by phone or on WhatsApp. We review the requirement and confirm tutor availability in Koti, Hyderabad.' },
+  { q: 'How can I find a home tutor in Koti?', a: 'Share the student’s class, board, subjects and preferred location through our Join as Parent form or on WhatsApp. We review the requirement and confirm tutor availability in Koti, Hyderabad.' },
   { q: 'Which classes and subjects are covered?', a: 'We support school classes with commonly requested subjects including Mathematics, Science, English, Social Studies and languages. Availability depends on the specific requirement.' },
   { q: 'Do you support CBSE, ICSE and Telangana State Board?', a: 'Yes. We help families seeking home tuition in Koti for CBSE, ICSE and State Board students, matching each request with relevant subject and curriculum experience.' },
   { q: 'Do you have Mathematics and Science home tutors in Koti?', a: 'Yes. Mathematics and Science are among our core subjects. Tell us the class and board so we can recommend a tutor who fits your learning needs.' },
   { q: 'Which areas do you cover?', a: `Koti, Hyderabad is our service area. We confirm tutor availability for each address before arranging a match.` },
   { q: 'How does the tutor-matching process work?', a: 'We first understand the student’s learning goals, subjects, board, schedule and location. We then share an appropriate tutor profile before classes begin.' },
   { q: 'Can I register as a home tutor in Koti?', a: 'Yes. Use the Join as Tutor form to share your qualifications, experience, subjects and preferred teaching area. Our team contacts shortlisted tutors.' },
-  { q: 'How do I contact Narendar Home Tuitions?', a: `Call or WhatsApp us on ${PHONE_DISPLAY}, or use the parent enquiry form. Include a preferred callback time and the student’s tuition requirement.` },
+  { q: 'How do I contact Narendar Home Tuitions?', a: 'Message us on WhatsApp or use the parent enquiry form. Include the student’s tuition requirement and preferred timings.' },
 ]
 
 function FaqItem({ q, a }: { q: string; a: string }) {

@@ -8,7 +8,6 @@ export const REGION = 'Telangana'
 
 export const PHONE_DISPLAY = '+91 63040 79622'
 export const PHONE_RAW = '+916304079622'
-export const PHONE_TEL = `tel:${PHONE_RAW}`
 
 export const WHATSAPP_NUMBER = '916304079622'
 

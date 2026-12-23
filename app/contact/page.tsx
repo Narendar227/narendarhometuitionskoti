@@ -16,7 +16,7 @@ export default function ContactPage() {
       <PageHero
         eyebrow="Contact"
         title="Contact our Koti team"
-        description="Tell us about your child’s learning needs and locality. Call, WhatsApp or send us a message to ask about tutor availability."
+        description="Tell us about your child’s learning needs and locality. Message us on WhatsApp or use the enquiry form to ask about tutor availability."
         breadcrumbItems={[{ label: 'Contact Us' }]}
       />
       <MapSection />

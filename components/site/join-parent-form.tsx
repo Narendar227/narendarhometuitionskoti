@@ -4,7 +4,7 @@ import { useState, type FormEvent } from 'react'
 import Link from 'next/link'
 import { CheckCircle2, Send } from 'lucide-react'
 import { Button } from '@/components/ui/button'
-import { BUSINESS_NAME, NEARBY_ENQUIRY_AREAS, PHONE_DISPLAY, PHONE_TEL, PRIMARY_AREA, SERVICE_AREAS, openWhatsApp } from './site-data'
+import { BUSINESS_NAME, NEARBY_ENQUIRY_AREAS, PRIMARY_AREA, SERVICE_AREAS, openWhatsApp } from './site-data'
 
 const fieldClass =
   'w-full rounded-xl border border-border bg-background px-4 py-3 text-sm text-foreground shadow-sm outline-none transition-colors placeholder:text-muted-foreground focus:border-brand focus:ring-2 focus:ring-brand/20'
@@ -47,7 +47,7 @@ export function JoinParentForm() {
       '',
       `Parent Name: ${get('parentName')}`,
       `Mobile: ${get('mobile')}`,
-      `Email: ${get('email')}`,
+
       `Student Name: ${get('studentName')}`,
       `Class: ${get('class')}`,
       `Board: ${get('board')}`,
@@ -56,7 +56,6 @@ export function JoinParentForm() {
       `Location: ${get('locality')}`,
       `Address: ${get('address')}`,
       `Preferred Timings: ${get('time')}`,
-      `Budget: ${get('budget')}`,
       `Additional Requirements: ${get('notes')}`,
       '',
       `Please contact me to confirm tutor availability in ${get('locality')}.`,
@@ -103,9 +102,6 @@ export function JoinParentForm() {
         </Field>
         <Field label="Mobile Number" htmlFor="mobile">
           <input id="mobile" name="mobile" type="tel" required inputMode="tel" pattern="[0-9+()\\s-]{10,}" title="Please enter a valid 10-digit mobile number" placeholder="10-digit mobile number" className={fieldClass} />
-        </Field>
-        <Field label="Email Address" htmlFor="email" optional>
-          <input id="email" name="email" type="email" placeholder="you@example.com" className={fieldClass} />
         </Field>
         <Field label="Student Name" htmlFor="studentName">
           <input id="studentName" name="studentName" required placeholder="Student's name" className={fieldClass} />
@@ -163,9 +159,6 @@ export function JoinParentForm() {
         <Field label="Preferred Tuition Timings" htmlFor="time">
           <input id="time" name="time" required placeholder="e.g. Weekdays 5–7 PM" className={fieldClass} />
         </Field>
-        <Field label="Budget" htmlFor="budget">
-          <input id="budget" name="budget" placeholder="e.g. ₹3000 – ₹5000 / month" className={fieldClass} />
-        </Field>
         <Field label="Additional Requirements" htmlFor="notes" full>
           <textarea id="notes" name="notes" rows={3} placeholder="Anything else we should know?" className={`${fieldClass} resize-none`} />
         </Field>
@@ -175,15 +168,10 @@ export function JoinParentForm() {
         <div role="alert" className="mt-6 rounded-xl border border-gold/40 bg-gold/10 px-4 py-3 text-sm text-foreground">
           <p className="font-semibold text-brand">WhatsApp could not be opened automatically.</p>
           <p className="mt-1 text-muted-foreground">
-            Your browser may have blocked the pop-up. Your details are still filled in —{' '}
+            Your browser may have blocked the pop-up. Your details are still filled in.{' '}
             <a href={blockedUrl} target="_blank" rel="noopener noreferrer" className="font-semibold text-brand underline">
-              tap here to open WhatsApp
-            </a>{' '}
-            or call us on{' '}
-            <a href={PHONE_TEL} className="font-semibold text-brand underline">
-              {PHONE_DISPLAY}
-            </a>
-            .
+              Tap here to open WhatsApp
+            </a>.
           </p>
         </div>
       ) : null}
